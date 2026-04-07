@@ -1,10 +1,63 @@
-echo "# Project-Alpha" >> README.md
-git init
-git add README.md
-git commit -m "first commit"
-git branch -M main
-git remote add origin https://github.com/hassankhan301/Project-Alpha.git
-git push -u origin main
-git remote add origin https://github.com/hassankhan301/Project-Alpha.git
-git branch -M main
-git push -u origin main
+S C:\Users\asp.APTECHNK1\Desktop\Project Alpha> git status
+On branch master
+
+No commits yet
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        commands/
+        form.html
+        index.html
+nothing added to commit but untracked files present (use "git add" to track)
+PS C:\Users\asp.APTECHNK1\Desktop\Project Alpha> git status
+
+Changes to be committed:
+        new file:   commands/comma.txt
+        new file:   form.html
+        new file:   index.html
+
+PS C:\Users\asp.APTECHNK1\Desktop\Project Alpha> git rm
+fatal: No pathspec was given. Which files should I remove?
+PS C:\Users\asp.APTECHNK1\Desktop\Project Alpha> git rm --cached index
+fatal: pathspec 'index' did not match any files
+PS C:\Users\asp.APTECHNK1\Desktop\Project Alpha>  git rm --cached index.html
+rm 'index.html'
+PS C:\Users\asp.APTECHNK1\Desktop\Project Alpha>
+PS C:\Users\asp.APTECHNK1\Desktop\Project Alpha> git rm --cached form.html
+rm 'form.html'
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   commands/comma.txt
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        .gitignore
+        index.html
+PS C:\Users\asp.APTECHNK1\Desktop\Project Alpha> git status
+On branch master
+
+No commits yet
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        .gitignore
+        commands/
+        index.html
+
+nothing added to commit but untracked files present (use "git add" to track)
+PS C:\Users\asp.APTECHNK1\Desktop\Project Alpha> git add .
+PS C:\Users\asp.APTECHNK1\Desktop\Project Alpha> git status
+On branch master
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   .gitignore
+        new file:   commands/comma.txt
+        new file:   index.html
+
+PS C:\Users\asp.APTECHNK1\Desktop\Project Alpha> 
